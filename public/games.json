@@ -4,8 +4,8 @@
       "id": 9098570654,
       "rootPlaceId": 90148635862803,
       "name": "[🎄EVENT] 🧟 Survive the Apocalypse",
-      "playing": 6866,
-      "visits": 304958320,
+      "playing": 5625,
+      "visits": 305012037,
       "likeRatio": 94,
       "icon": "https://tr.rbxcdn.com/180DAY-2a3547be02224b0e81154fb1e3bc465d/768/432/Image/Png/noFilter"
     },
@@ -13,8 +13,8 @@
       "id": 7629331599,
       "rootPlaceId": 129827112113663,
       "name": "[🎄2x] Prospecting! 💎",
-      "playing": 1896,
-      "visits": 280562767,
+      "playing": 1629,
+      "visits": 280579007,
       "likeRatio": 96,
       "icon": "https://tr.rbxcdn.com/180DAY-3e06262bdab91fd3d23b05e6f113752a/768/432/Image/Png/noFilter"
     },
@@ -22,8 +22,8 @@
       "id": 10035204815,
       "rootPlaceId": 124216119978534,
       "name": "[♻️] Ride A Pet",
-      "playing": 392,
-      "visits": 463763226,
+      "playing": 449,
+      "visits": 463770747,
       "likeRatio": 96,
       "icon": "https://tr.rbxcdn.com/180DAY-3ffbd41c5b51c95ae19350431588608e/768/432/Image/Png/noFilter"
     },
@@ -31,8 +31,8 @@
       "id": 5991139138,
       "rootPlaceId": 17504117264,
       "name": "Football RNG ⚽",
-      "playing": 17,
-      "visits": 76567654,
+      "playing": 14,
+      "visits": 76567880,
       "likeRatio": 88,
       "icon": "https://tr.rbxcdn.com/180DAY-14b8cc238ad1ca70b24e01821a616fd1/768/432/Image/Png/noFilter"
     },
@@ -40,26 +40,26 @@
       "id": 8470980958,
       "rootPlaceId": 132894356068775,
       "name": "Build a Mech",
-      "playing": 12,
-      "visits": 15930559,
+      "playing": 11,
+      "visits": 15930809,
       "likeRatio": 97,
       "icon": "https://tr.rbxcdn.com/180DAY-47eb7b3daf4c3be28cb6ffd477bbafe9/768/432/Image/Png/noFilter"
     },
     {
-      "id": 8695949193,
-      "rootPlaceId": 102304385522813,
-      "name": "[🐉UPD]Mythical Tower Defense",
-      "playing": 6,
-      "visits": 5047151,
-      "likeRatio": 98,
-      "icon": "https://tr.rbxcdn.com/180DAY-713d84ed1af750edb9a2d177fd6a049f/768/432/Image/Png/noFilter"
+      "id": 6936093513,
+      "rootPlaceId": 128513842376773,
+      "name": "The Last Key: Eyeball’s Escape",
+      "playing": 3,
+      "visits": 1103310,
+      "likeRatio": 78,
+      "icon": "https://tr.rbxcdn.com/180DAY-292f1a4d4bc2770e309a3611844fc7f5/768/432/Image/Png/noFilter"
     },
     {
       "id": 4759813126,
       "rootPlaceId": 13716027142,
       "name": "😱 Stay In The Light",
-      "playing": 4,
-      "visits": 20460709,
+      "playing": 2,
+      "visits": 20460775,
       "likeRatio": 67,
       "icon": "https://tr.rbxcdn.com/180DAY-4d6ed1f3806ebc1f65c2b62528e716a3/768/432/Image/Png/noFilter"
     },
@@ -67,10 +67,28 @@
       "id": 1680246327,
       "rootPlaceId": 4911733121,
       "name": "[2X 💰] Bank Tycoon 2",
-      "playing": 2,
-      "visits": 24126511,
+      "playing": 1,
+      "visits": 24126532,
       "likeRatio": 78,
       "icon": "https://tr.rbxcdn.com/180DAY-6668523303333d9321e3b35df374e3ea/768/432/Image/Png/noFilter"
+    },
+    {
+      "id": 8118561812,
+      "rootPlaceId": 101385885290281,
+      "name": "[♾️] Lift! 💪",
+      "playing": 1,
+      "visits": 1261439,
+      "likeRatio": 87,
+      "icon": "https://tr.rbxcdn.com/180DAY-7aaacf7b7ee8c196da4bb25c5d1034a6/768/432/Image/Png/noFilter"
+    },
+    {
+      "id": 8695949193,
+      "rootPlaceId": 102304385522813,
+      "name": "[🐉UPD]Mythical Tower Defense",
+      "playing": 1,
+      "visits": 5047195,
+      "likeRatio": 98,
+      "icon": "https://tr.rbxcdn.com/180DAY-713d84ed1af750edb9a2d177fd6a049f/768/432/Image/Png/noFilter"
     },
     {
       "id": 7577218041,
@@ -80,15 +98,6 @@
       "visits": 49165020,
       "likeRatio": 94,
       "icon": "https://tr.rbxcdn.com/180DAY-df20af94930e8e4aa1df32e7fa2c4bb1/768/432/Image/Png/noFilter"
-    },
-    {
-      "id": 6936093513,
-      "rootPlaceId": 128513842376773,
-      "name": "The Last Key: Eyeball’s Escape",
-      "playing": 0,
-      "visits": 1103305,
-      "likeRatio": 78,
-      "icon": "https://tr.rbxcdn.com/180DAY-292f1a4d4bc2770e309a3611844fc7f5/768/432/Image/Png/noFilter"
     },
     {
       "id": 5374476232,
@@ -104,7 +113,7 @@
       "rootPlaceId": 12559115497,
       "name": "[UPD] Car Rental Tycoon",
       "playing": 0,
-      "visits": 7519822,
+      "visits": 7519824,
       "likeRatio": 89,
       "icon": "https://tr.rbxcdn.com/180DAY-eba2acc270afc354bfaee09c52d14686/768/432/Image/Png/noFilter"
     },
@@ -113,7 +122,7 @@
       "rootPlaceId": 14903412499,
       "name": "Obby But You're Blind",
       "playing": 0,
-      "visits": 2264432,
+      "visits": 2264440,
       "likeRatio": 62,
       "icon": "https://tr.rbxcdn.com/180DAY-eddd826e64d06a5dce31164ada749b3d/768/432/Image/Png/noFilter"
     },
@@ -134,15 +143,6 @@
       "visits": 179229,
       "likeRatio": 63,
       "icon": "https://tr.rbxcdn.com/180DAY-ffec1ee9d833e8f1f3f00c976772e06f/768/432/Image/Png/noFilter"
-    },
-    {
-      "id": 8118561812,
-      "rootPlaceId": 101385885290281,
-      "name": "[♾️] Lift! 💪",
-      "playing": 0,
-      "visits": 1261432,
-      "likeRatio": 87,
-      "icon": "https://tr.rbxcdn.com/180DAY-7aaacf7b7ee8c196da4bb25c5d1034a6/768/432/Image/Png/noFilter"
     },
     {
       "id": 8663821186,
